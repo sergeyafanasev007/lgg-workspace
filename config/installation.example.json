@@ -1,0 +1,19 @@
+{
+  "leaderNames": {
+    "strategy": "Координатор",
+    "product": "Методист",
+    "media": "Реклама",
+    "partners": "Партнёрства"
+  },
+  "initialStaff": {
+    "strategy": null,
+    "product": null,
+    "media": null,
+    "partners": null
+  },
+  "sectionIds": {
+    "vk": null,
+    "avito": null,
+    "partners": null
+  }
+}

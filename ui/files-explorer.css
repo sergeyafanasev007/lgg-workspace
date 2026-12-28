@@ -1,0 +1,94 @@
+/* File library surfaces intentionally stay in the shared milk palette. */
+.fx-tabs { flex-wrap:wrap; gap:12px; }
+.fx-library { min-width:0; }
+.fx-library h2,.fx-library h3,.fx-library p { margin:0; }
+.fx-library h2 { overflow-wrap:anywhere; line-height:1.15; font-size:clamp(23px,3vw,31px); color:var(--navy); letter-spacing:-.04em; }
+.fx-path { display:flex; flex-wrap:wrap; align-items:center; gap:6px; color:var(--muted); font-size:13px; padding:0 0 16px; }
+.fx-path button { border:0; background:none; padding:4px 2px; min-height:32px; border-radius:4px; color:#304d89; }
+.fx-path [aria-current] { color:var(--navy); font-weight:650; }
+.fx-path>svg,.fx-path button svg { width:15px; height:15px; }
+.fx-path>span,.fx-path button { overflow-wrap:anywhere; text-align:left; }
+.fx-heading { display:flex; align-items:flex-start; flex-wrap:wrap; justify-content:space-between; gap:16px; margin-bottom:22px; }
+.fx-heading>div:first-child { flex: 1 1 220px; min-width:0; }
+.fx-heading p,.fx-note { margin-top:7px; color:var(--muted); }
+.fx-library-actions,.fx-row-actions,.fx-photo-tools,.fx-photo-steps { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+.fx-library-actions button { min-height:40px; }
+.fx-toolbar { display:flex; align-items:stretch; flex-wrap:wrap; gap:8px; padding:10px; background:#f3ecdf; border:1px solid var(--line); border-radius:12px; }
+.fx-toolbar select { flex:0 1 auto; }
+.fx-toolbar .fx-search { display:flex; flex:1 1 230px; flex-direction:row; min-width:0; gap:7px; align-items:center; margin:0; background:var(--control); border:1px solid var(--line); padding-left:11px; border-radius:8px; color:var(--muted); }
+.fx-search input { margin:0; width:100%; min-width:0; padding:9px 5px 9px 0; border:0; background:transparent; }
+.fx-search:focus-within { outline:2px solid #245ff2; outline-offset:1px; }
+.fx-search input:focus-visible { outline:none; }
+.fx-thumb-toggle[aria-pressed=true],.fx-photo-tools button[aria-pressed=true] { border-color:#9bb2d0; background:#e9edf4; color:#233b6c; }
+.fx-group { margin-top:24px; }
+.fx-group h3 { display:flex; align-items:center; gap:8px; color:var(--ink); font-size:17px; line-height:1.35; margin:0 0 12px; }
+.fx-group h3>svg { width:17px; height:17px; color:#5f6e8a; }
+.fx-group h3>span { font-size:12px; font-weight:650; line-height:1; color:#4e5769; border-radius:100px; background:#ece5d9; padding:5px 7px; }
+.fx-folder-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr)); gap:10px; }
+.fx-folder-card { padding:0; margin:0; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+  background:color-mix(in srgb,var(--fx-tint) 5%,var(--control)); border:1px solid color-mix(in srgb,var(--fx-tint) 27%,var(--line)); border-radius:12px; }
+.fx-folder-open,.fx-dir-open,.fx-manage-open { color:var(--ink); border:0; background:none; text-align:left; justify-content:flex-start; min-width:0; }
+.fx-folder-open { display:flex; flex-direction:column; align-items:flex-start; width:100%; height:100%; padding:16px 13px 15px; gap:8px; border-radius:11px; }
+.fx-folder-open:hover,.fx-dir-open:hover,.fx-manage-open:hover { background:#ebe5da78; color:var(--navy); }
+.fx-folder-open>span,.fx-folder-open strong,.fx-folder-open small,.fx-dir-open span,.fx-manage-open { max-width:100%; overflow-wrap:anywhere; }
+.fx-folder-open strong { display:block; font-size:15px; line-height:1.25; }
+.fx-folder-open small,.fx-dir-open small,.fx-manage-open small { display:block; margin-top:4px; color:var(--muted); font-size:12px; font-weight:400; }
+.fx-folder-glyph { width:45px; height:37px; flex:none; }
+.fx-folder-back { fill:color-mix(in srgb,var(--fx-tint) 71%,white); stroke:color-mix(in srgb,var(--fx-tint) 66%,#394760); stroke-width:1.5; }
+.fx-folder-front { fill:color-mix(in srgb,var(--fx-tint) 40%,#fff5dc); stroke:color-mix(in srgb,var(--fx-tint) 64%,#394760); stroke-width:1.4; }
+.fx-folder-line { stroke:#fff9; stroke-width:1.5; stroke-linecap:round; }
+.fx-row-actions { gap:3px; flex-wrap:nowrap; }
+.fx-row-actions button { background:transparent; color:#526078; border:1px solid transparent; padding:7px; min-width:33px; min-height:34px; }
+.fx-row-actions button svg { width:15px; height:15px; }
+.fx-row-actions button:hover { border-color:var(--line); color:var(--blue); background:var(--surface); }
+.fx-row-actions button:last-child:hover { color:#a33040; }
+.fx-folder-card>.fx-row-actions { align-self:stretch; flex-direction:column; justify-content:center; padding:4px 5px 4px 0; }
+.fx-dir-list { display:flex; flex-wrap:wrap; gap:8px; }
+.fx-dir { display:flex; align-items:center; min-width:0; max-width:100%; border:1px solid var(--line); border-left:3px solid var(--fx-tint); background:var(--control); border-radius:9px; }
+.fx-dir-open { gap:7px; padding:8px 10px; min-height:39px; }
+.fx-dir-open svg { width:15px; height:15px; }
+.fx-dir-open svg:last-child { color:var(--muted); width:12px; }
+.fx-dir .fx-row-actions { padding-right:3px; border-left:1px solid var(--line); }
+.fx-file-button { display:flex; flex-direction:row !important; justify-content:flex-start; align-items:center !important; text-align:left; min-width:0; }
+.fx-file-button .fx-file-caption { display:flex; flex-direction:column; min-width:0; align-items:flex-start; gap:2px; text-align:left; white-space:normal; }
+.fx-file-caption strong,.fx-file-caption small { overflow-wrap:anywhere; max-width:100%; }
+.fx-library .fx-file-caption strong { white-space:normal; text-overflow:clip; }
+img.fx-thumb { display:block; flex:none; width:46px; height:42px; margin:0; object-fit:cover; background:var(--recessed); border-radius:6px; }
+.fx-manage-row { display:flex; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid var(--line); }
+.fx-manage-row .fx-folder-glyph { width:32px; height:26px; }
+.fx-manage-open { flex:1 1 auto; display:block; padding:5px; font-weight:600; }
+.fx-palette { display:flex; flex-wrap:wrap; gap:6px; align-items:center; padding:8px 0; border:0; margin:0; }
+.fx-palette legend { font-weight:600; padding:0; }
+.fx-palette>button { width:34px; height:34px; padding:0; background:var(--fx-tint); border:2px solid var(--control); border-radius:50%; }
+.fx-palette>button[aria-pressed=true] { outline:2px solid var(--navy); }
+.fx-palette>button svg { width:18px; height:18px; color:white; stroke-width:3; filter:drop-shadow(0 1px 1px #18233f); }
+.fx-palette .fx-custom { display:flex; flex-direction:row; align-items:center; gap:6px; margin:0 0 0 3px; white-space:nowrap; }
+.fx-custom input { padding:1px; border:1px solid var(--line); width:36px; height:32px; margin:0; cursor:pointer; }
+dialog:has(.fx-photo) { width:min(820px,96%); }
+.fx-photo-tools { margin:12px 0 8px; }
+.fx-photo-steps { margin-left:auto; }
+.fx-photo-tools button { min-height:38px; }
+.fx-photo-steps output { text-align:center; min-width:45px; font-variant-numeric:tabular-nums; }
+.fx-photo-stage { height:clamp(150px,51dvh,520px); overflow:auto; background:#ede8df; border:1px solid var(--line); border-radius:9px; overscroll-behavior:contain; }
+.fx-photo-paper { min-width:100%; min-height:100%; width:max-content; display:flex; align-items:center; justify-content:center; }
+.fx-photo-paper img { display:block; flex:none; max-width:none; max-height:none; margin:0; padding:0; object-fit:contain; border:0; border-radius:0; }
+.fx-photo + a { margin-top:12px; }
+@media(max-width:650px) {
+  .fx-tabs { align-items:stretch; }
+  .fx-tabs>.tabs { max-width:100%; }
+  .fx-heading { margin-bottom:12px; gap:10px; }
+  .fx-path { padding-bottom:11px; }
+  .fx-toolbar { padding:8px; }
+  .fx-toolbar .fx-search { flex-basis:100%; }
+  .fx-toolbar select,.fx-toolbar button { flex:1 1 110px; }
+  .fx-folder-grid { grid-template-columns:repeat(auto-fill,minmax(min(100%,164px),1fr)); gap:8px; }
+  .fx-folder-open { padding:12px 8px 12px 10px; }
+  .fx-row-actions button { min-height:40px; min-width:37px; }
+  .fx-folder-card>.fx-row-actions { padding-right:2px; }
+  .fx-group { margin-top:18px; }
+  .fx-dir { flex:1 1 220px; justify-content:space-between; }
+  .fx-dir-open { flex:1; }
+  .fx-file-button { flex:1 1 170px; }
+  .fx-photo-tools { gap:4px; }
+  .fx-photo-tools button { padding:7px 8px; min-height:40px; }
+}

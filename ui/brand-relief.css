@@ -1,0 +1,44 @@
+/* A tiny cast-enamel LGG badge. The original bitmap, crop, footprint and wordmark
+   stay unchanged. Only the lighting, bevel and cast edge belong to this layer. */
+.logo > .brand-art {
+  isolation: isolate;
+  mix-blend-mode: normal;
+  border-radius: 12% / 25%;
+  background: linear-gradient(151deg, #fffdf6 8%, #faf6ea 53%, #ede6d7 100%);
+  box-shadow: 0 1px 0 #b5b4ab, 0 2px 0 #7e8390,
+              0 3px 0 #525c74, 0 5px 6px -3px rgb(22 37 74 / 28%);
+  transform-origin: center 70%;
+}
+.logo > .brand-art > img {
+  mix-blend-mode: multiply;
+}
+.logo > .brand-art::before,
+.logo > .brand-art::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border-radius: inherit;
+}
+.logo > .brand-art::before {
+  inset: 0;
+  box-shadow: inset 0 1px 0 #fffef9, inset 1px 0 0 #fff9,
+              inset 0 -1px 0 #a6a39499, inset -1px 0 0 #bdb7a980;
+}
+.logo > .brand-art::after {
+  inset: 2px 5px;
+  background: linear-gradient(114deg, transparent 12%, #fffffc80 14%,
+      #fffffc28 20%, transparent 36%) 0 0 / 100% 1px no-repeat;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .logo > .brand-art {
+    transition: transform 200ms cubic-bezier(.2,.72,.24,1);
+  }
+  .logo > .brand-art:hover {
+    transform: perspective(350px) rotateX(5deg) rotateY(-5deg);
+  }
+}
+@media (forced-colors: active) {
+  .logo > .brand-art { box-shadow: none; outline: 1px solid CanvasText; background: white; }
+  .logo > .brand-art::before, .logo > .brand-art::after { display: none; }
+  .logo > .brand-art > img { mix-blend-mode: normal; }
+}
